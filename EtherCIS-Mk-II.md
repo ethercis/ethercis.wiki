@@ -9,9 +9,35 @@ This page and children are for a revamped version of the EtherCIS project that w
 
 ## Assumptions & Constraints
 
-## Architecture
+## Resources
 
-## Project Management
+### Team & Roles
+
+We will have developers from:
+* Adoc - Christian Chevalley
+* Ripple (UK) - xx
+* HighMed (Germany) - xx
+* Commercial partners - xx
+* Core Consulting (Brazil) - xx
+* others
+
+Over time, the team members will change and move around, so it is essential that that it is clear how everyone should operate on a 'role' basis.
+
+In order to achieve coherence in the architecture and also in project management, we will need to have some roles, such as the following:
+* chief architect - ensure architecture remains coherent, and that proposed changes make sense.
+* merge/build manager - ensure that the downstream builds remain coherent, and correct. Heavily aided by continuous build/test environment.
+* test engineer - primary author and maintainer of the test environment.
+
+### Project Management
+
+As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual plan of release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
+
+An initial proposal to achieve this is:
+* do the project planning, release management, time tracking on Jira or a similar tool, in agile mode.
+* provide a Jira help-desk project to capture customer problem reports, issues, etc. These issues will generally lead to new CRs in the main Jira project.
+* do the fine-grained management of bug resolution, implementation decisions with the Github repo issue trackers.
+
+## Architecture
 
 ## Build Management
 
@@ -19,3 +45,6 @@ This page and children are for a revamped version of the EtherCIS project that w
 
 ## GitHub Repo Management
 
+Firstly we need to standardise the Git workflow everyone is using. It MUST be exactly the same. The workflow should probably either be [git-flow](https://nvie.com/posts/a-successful-git-branching-model/), or the [hackernoon variant](https://hackernoon.com/a-branching-and-releasing-strategy-that-fits-github-flow-be1b6c48eca2).
+
+Either of these workflows can be used to separate developer changes from the build master, and ensure quality is maintained in the build products.
