@@ -6,6 +6,7 @@ This page and children are for a revamped version of the EtherCIS project that w
 1. better separation of developer changes from build, with better control over merging
 1. build products to suit different user types, e.g. Maven, Docker
 1. common Git repo workflow that everyone uses
+1. ADL2/AOM2/OPT2 system
 
 ## Assumptions & Constraints
 
@@ -48,3 +49,7 @@ An initial proposal to achieve this is:
 Firstly we need to standardise the Git workflow everyone is using. It MUST be exactly the same. The workflow should probably either be [git-flow](https://nvie.com/posts/a-successful-git-branching-model/), or the [hackernoon variant](https://hackernoon.com/a-branching-and-releasing-strategy-that-fits-github-flow-be1b6c48eca2).
 
 Either of these workflows can be used to separate developer changes from the build master, and ensure quality is maintained in the build products.
+
+## ADL2/AOM2/OPT2
+
+We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
