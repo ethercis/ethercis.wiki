@@ -2,11 +2,13 @@ This page and children are for a revamped version of the EtherCIS project that w
 
 ## Goals
 
+1. ensure build stability for current deployers
 1. reduce workload for Christian
+1. reduce 'dependency hell' for deployers
 1. better separation of developer changes from build, with better control over merging
 1. build products to suit different user types, e.g. Maven, Docker
 1. common Git repo workflow that everyone uses
-1. ADL2/AOM2/OPT2 system
+1. ADL2/AOM2/OPT2 implementation
 
 ## Assumptions & Constraints
 
