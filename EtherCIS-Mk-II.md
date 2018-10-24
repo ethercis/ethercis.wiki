@@ -2,6 +2,7 @@ This page and children are for a revamped version of the EtherCIS project that w
 
 ## Goals
 
+1. production quality deliverables
 1. ensure build stability for current deployers
 1. reduce workload for Christian
 1. reduce 'dependency hell' for deployers
