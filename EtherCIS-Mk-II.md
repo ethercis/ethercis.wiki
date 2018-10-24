@@ -13,6 +13,8 @@ This page and children are for a revamped version of the EtherCIS project that w
 
 ## Assumptions & Constraints
 
+This project will largely be executed by a number of remote groups, initially located in UK, Germany, Thailand, Brazil, but of course this will change over time. This presents certain challenges for working together, especially in an agile way. The timezones of UK/Germany/Brazil can just about considered as one (Brazil is 2h behind UK in European winter months); Thailand is more difficult, but Christian is used to the situation.
+
 ## Resources
 
 ### Team & Roles
@@ -32,6 +34,16 @@ In order to achieve coherence in the architecture and also in project management
 * merge/build manager - ensure that the downstream builds remain coherent, and correct. Heavily aided by continuous build/test environment.
 * test engineer - primary author and maintainer of the test environment.
 
+### Team Communication
+
+Since the team is spread across multiple countries, we will need to rely heavily on electronic communications, as follows:
+
+* an asynch chat tool - currently this is Gitter
+* reliable issue tracking for bugs, fine-grained fixes etc - currently Github issues
+* project management view, for planning work - e.g. Jira
+* teleconf facility for team meetings
+** some teams love weekly standups. Having experienced them, I am not a great fan of forced meetings at more than 2-week or month intervals. One suggestion would be routine monthly dev meeting, with ad hoc telecons to discuss issues as needed.
+
 ### Project Management
 
 As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual plan of release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
@@ -43,10 +55,12 @@ An initial proposal to achieve this is:
 
 ## Architecture
 
-### XXX
+### Services
 
-### ADL2/AOM2/OPT2
+### Semantic - ADL2/AOM2/OPT2
 We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
+
+### Deployment Architecture
 
 ## Documentation
 
