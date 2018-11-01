@@ -10,6 +10,9 @@ This page and children are for a revamped version of the EtherCIS project that w
 1. build products to suit different user types, e.g. Maven, Docker
 1. common Git repo workflow that everyone uses
 1. ADL2/AOM2/OPT2 implementation
+1. (vitagroup) securing the code quality through unit and integration tests
+1. (vitagroup) usage of standard frameworks (e.g. Spring Boot)
+
 
 ## Assumptions & Constraints
 
@@ -56,6 +59,8 @@ An initial proposal to achieve this is:
 ## Architecture
 
 ### Services
+(vitagroup) The authentication should use the OpenID Connect/ OAuth 2.0 standard instead of a custom implementation as it is right now.  Furthermore, the current service layer implementation should be replaced by one who uses the Spring Boot application framework, this would not only make using OAuth 2.0 trivial, since there is already an implementation for Spring Boot, but also reduce the code complexity. 
+It should be a priority to make the REST Endpoints compatible with the OpenEHR REST EHR API as soon as it is final. (/vitagroup)
 
 ### Semantic - ADL2/AOM2/OPT2
 We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
@@ -65,7 +70,7 @@ We propose to make EtherCIS the first openEHR implementation to migrate to ADL2,
 ## Documentation
 
 ## Build Management
-
+(vitagroup) For continuous integration CircleCI has a free Plan for open source Projects, as has sonarcloud for code analysis.  In generality, part of the build process should be automatic and comprehensive Unit and Integration tests.  We should priories code quality and error freedom before features. (/vitagroup)
 ## Test Environment
 
 ## GitHub Repo Management
