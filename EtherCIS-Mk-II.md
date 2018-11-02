@@ -3,6 +3,7 @@ This page and children are for a revamped version of the EtherCIS project that w
 ## Goals
 
 1. production quality deliverables
+1. achieve code quality through unit and integration tests [vitagroup]
 1. ensure build stability for current deployers
 1. reduce workload for Christian
 1. reduce 'dependency hell' for deployers
@@ -10,9 +11,8 @@ This page and children are for a revamped version of the EtherCIS project that w
 1. build products to suit different user types, e.g. Maven, Docker
 1. common Git repo workflow that everyone uses
 1. ADL2/AOM2/OPT2 implementation
-1. (vitagroup) securing the code quality through unit and integration tests
-1. (vitagroup) usage of standard frameworks (e.g. Spring Boot)
-
+1. support for openEHR demographics
+1. usage of standard frameworks (e.g. Spring Boot) [vitagroup]
 
 ## Assumptions & Constraints
 
