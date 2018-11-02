@@ -84,8 +84,11 @@ xxx
 ## Documentation
 
 ## Build Management
-(vitagroup) For continuous integration CircleCI has a free Plan for open source Projects, as has sonarcloud for code analysis.  In generality, part of the build process should be automatic and comprehensive Unit and Integration tests.  We should priories code quality and error freedom before features. (/vitagroup)
+For continuous integration CircleCI has a free Plan for open source Projects, as has sonarcloud for code analysis.  In generality, part of the build process should be automatic and comprehensive Unit and Integration tests.  We should priories code quality and error freedom before features. [vitagroup].
+
 ## Test Environment
+
+xxx
 
 ## GitHub Repo Management
 
