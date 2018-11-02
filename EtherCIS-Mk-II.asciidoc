@@ -23,16 +23,18 @@ This project will largely be executed by a number of remote groups, initially lo
 ### Team & Roles
 
 We will have developers from:
+
 * Adoc - Christian Chevalley
 * Ripple (UK) - xx
 * HighMed (Germany) - xx
-* Commercial partners - xx
+* VitaGroup (Germany) - xx
 * Core Consulting (Brazil) - xx
 * others
 
 Over time, the team members will change and move around, so it is essential that that it is clear how everyone should operate on a 'role' basis.
 
 In order to achieve coherence in the architecture and also in project management, we will need to have some roles, such as the following:
+
 * chief architect - ensure architecture remains coherent, and that proposed changes make sense.
 * merge/build manager - ensure that the downstream builds remain coherent, and correct. Heavily aided by continuous build/test environment.
 * test engineer - primary author and maintainer of the test environment.
