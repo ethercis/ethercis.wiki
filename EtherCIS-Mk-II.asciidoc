@@ -56,6 +56,7 @@ Since the team is spread across multiple countries, we will need to rely heavily
 As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual plan of release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
 
 An initial proposal to achieve this is:
+
 * do the project planning, release management, time tracking on Jira or a similar tool, in agile mode.
 * provide a Jira help-desk project to capture customer problem reports, issues, etc. These issues will generally lead to new CRs in the main Jira project.
 * do the fine-grained management of bug resolution, implementation decisions with the Github repo issue trackers.
@@ -71,6 +72,7 @@ It should be a priority to make the REST Endpoints compatible with the OpenEHR R
 ### openEHR Demographics
 
 ### Semantic - ADL2/AOM2/OPT2
+
 We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
 
 ### Software Architecture
@@ -84,6 +86,7 @@ xxx
 ## Documentation
 
 ## Build Management
+
 For continuous integration CircleCI has a free Plan for open source Projects, as has sonarcloud for code analysis.  In generality, part of the build process should be automatic and comprehensive Unit and Integration tests.  We should priories code quality and error freedom before features. [vitagroup].
 
 ## Test Environment
