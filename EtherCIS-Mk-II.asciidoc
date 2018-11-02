@@ -71,6 +71,12 @@ It should be a priority to make the REST Endpoints compatible with the OpenEHR R
 ### Semantic - ADL2/AOM2/OPT2
 We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
 
+### Software Architecture
+
+#### Standard Java frameworks v custom code
+
+xxx
+
 ### Deployment Architecture
 
 ## Documentation
