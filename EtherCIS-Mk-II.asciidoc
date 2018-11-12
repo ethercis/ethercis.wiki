@@ -31,6 +31,7 @@ We will have developers from:
 * HighMed (Germany) - xx
 * VitaGroup (Germany) - xx
 * Core Consulting (Brazil) - xx
+* https://github.com/robdyke[Rob Dyke]
 * others
 
 Over time, the team members will change and move around, so it is essential that that it is clear how everyone should operate on a 'role' basis.
