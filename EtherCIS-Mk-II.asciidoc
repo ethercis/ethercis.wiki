@@ -124,6 +124,10 @@ Spring - dependency injection
 
 It should be a priority to make the REST Endpoints compatible with the OpenEHR REST EHR API as soon as it is final.[vitagroup].
 
+### openEHR Flat JSON v Canonical APIs
+
+xxx
+
 ## Documentation
 
 The project needs to provide the following kinds of lightweight documentation:
@@ -172,3 +176,12 @@ We propose to make EtherCIS the first openEHR implementation to migrate to ADL2,
 ### Software Architecture
 
 ### Deployment Architecture
+
+## Application Building on EhterCIS Mk II
+
+### Current technologies
+
+### Proposed directions
+
+### Challenges & making things easier
+
