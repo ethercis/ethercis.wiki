@@ -4,17 +4,24 @@ NOTE: ADDING TO THIS PAGE -  feel free to add notes, comments etc, just put an i
 
 ## Goals
 
+### Business
 1. production quality deliverables
 1. achieve code quality through unit and integration tests [vitagroup]
 1. ensure build stability for current deployers
+
+### Human
 1. reduce workload for Christian
-1. reduce 'dependency hell' for deployers
+1. reduce 'dependency hell' for deployers / devs
 1. better separation of developer changes from build, with better control over merging
+
+### Technological
 1. build products to suit different user types, e.g. Maven, Docker
 1. common Git repo workflow that everyone uses
+1. usage of standard frameworks (e.g. Spring Boot) [vitagroup]
+
+### Product
 1. ADL2/AOM2/OPT2 implementation
 1. support for openEHR demographics
-1. usage of standard frameworks (e.g. Spring Boot) [vitagroup]
 1. Establish a sophisticated and configurable Access Control Model. [vitagroup]
 
 ## Assumptions & Constraints
