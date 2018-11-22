@@ -1,4 +1,4 @@
-This page and children are for a revamped version of the EtherCIS project that will enable more developers to collaborate, simplify and improve build products, and take the pressure off its inventor, Christian Chevalley. Why 'Mk II'? Well as Deep Purple proved in the 70s, MkII is in fact the best version of anything...
+This page &test children are for a revamped version of the EtherCIS project that will enable more developers to collaborate, simplify and improve build products, and take the pressure off its inventor, Christian Chevalley. Why 'Mk II'? Well as Deep Purple proved in the 70s, MkII is in fact the best version of anything...
 
 NOTE: ADDING TO THIS PAGE -  feel free to add notes, comments etc, just put an indication of who you are in square brackets at the end like I do here [T Beale].
 
@@ -118,7 +118,3 @@ We propose to make EtherCIS the first openEHR implementation to migrate to ADL2,
 ### Software Architecture
 
 ### Deployment Architecture
-
-
-## 
-end note TS
