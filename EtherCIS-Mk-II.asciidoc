@@ -24,13 +24,9 @@ NOTE: ADDING TO THIS PAGE -  feel free to add notes, comments etc, just put an i
 1. support for openEHR demographics
 1. Establish a sophisticated and configurable Access Control Model. [vitagroup]
 
-## Assumptions & Constraints
-
-This project will largely be executed by a number of remote groups, initially located in UK, Germany, Thailand, Brazil, but of course this will change over time. This presents certain challenges for working together, especially in an agile way. The timezones of UK/Germany/Brazil can just about considered as one (Brazil is 2h behind UK in European winter months); Thailand is more difficult, but Christian is used to the situation.
-
 ## Participating organisations
 
-The EtherCIS Mk II project will have the following participating organisations
+The EtherCIS Mk II project will have the following participating organisations.
 
 * Ripple (UK) - Tony Shannon
 * Inidus (UK) - ??
@@ -39,11 +35,13 @@ The EtherCIS Mk II project will have the following participating organisations
 * Core Consulting (Brazil) - Ricardo Goncalves
 * Endeavour (UK) - David Stables
 
+We will proceed on the basis that these and any other organisations who will meet internal needs using EtherCIS Mk II will provide resources, and be treated as 'stakeholders'. Their representatives will form the *governance board* of the new project.
+
 ## Resources
 
 ### Human resources
 
-Individuals currently involved in project setup:
+Individuals currently available / interested:
 
 * Christian Chevalley (original EtherCIS lead);
 * Ripple (UK) - Tony Shannon, Phil Barrett
@@ -77,6 +75,7 @@ The responsibilities of the project management function on EtherCIS Mk II will b
 
 * managing the product roadmap, via liaison with participating org representatives
 * ensuring that what the roadmap contains has adequate resources (e.g. by identifying gaps and asking the group for more resources)
+* ensure that 
 
 ### Roadmap / product definition
 
@@ -97,6 +96,10 @@ Since the team is spread across multiple countries, we will need to rely heavily
 * project management view, for planning work - e.g. Jira, Waffle
 * teleconf facility for team meetings
 ** some teams love weekly standups. Having experienced them, I am not a great fan of forced meetings at more than 2-week or month intervals, given that a lot of comms happens on slack, email and similar tools. One suggestion would be routine monthly dev meeting, with ad hoc telecons to discuss issues as needed.
+
+## Assumptions & Constraints
+
+This project will largely be executed by a number of remote groups, initially located in UK, Germany, Thailand, Brazil, but of course this will change over time. This presents certain challenges for working together, especially in an agile way. The timezones of UK/Germany/Brazil can just about considered as one (Brazil is 2h behind UK in European winter months); Thailand is more difficult, but Christian is used to the situation.
 
 ## Technology Choices
 
