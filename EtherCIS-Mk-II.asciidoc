@@ -28,42 +28,57 @@ NOTE: ADDING TO THIS PAGE -  feel free to add notes, comments etc, just put an i
 
 This project will largely be executed by a number of remote groups, initially located in UK, Germany, Thailand, Brazil, but of course this will change over time. This presents certain challenges for working together, especially in an agile way. The timezones of UK/Germany/Brazil can just about considered as one (Brazil is 2h behind UK in European winter months); Thailand is more difficult, but Christian is used to the situation.
 
-## Resources
+## Participating organisations
 
-### Team & Roles
+The EtherCIS Mk II project will have the following participating organisations
 
-We will have representatives from:
-
-* Ripple (UK) - Tony Shannon, Phil Barrett, Christian Chevalley
+* Ripple (UK) - Tony Shannon
+* Inidus (UK) - ??
 * HighMed (Germany) - Birger Haarbrandt
-* VitaGroup (Germany) - Stefan Shraps, Stefan Spiska, Ralf Schneider 
+* VitaGroup (Germany) - Stefan Shraps
 * Core Consulting (Brazil) - Ricardo Goncalves
 * Endeavour (UK) - David Stables
-* Individual experts:
-** Seref Arikan (UK)
-** Rob Tweed (UK)
-** https://github.com/robdyke[Rob Dyke] (UK)
-* others
+
+## Resources
+
+### Human resources
+
+Individuals currently involved in project setup:
+
+* Christian Chevalley (original EtherCIS lead);
+* Ripple (UK) - Tony Shannon, Phil Barrett
+* HighMed (Germany) - Birger Haarbrandt, Jake 
+* VitaGroup (Germany) - Stefan Shraps, Stefan Spiska, Ralf Schneider 
+* Core Consulting (Brazil) - Ricardo Goncalves
+* Endeavour (UK) - (David Stables), devs
+* Seref Arikan (UK)
+* Rob Tweed (UK)
+* https://github.com/robdyke[Rob Dyke] (UK)
+* others?
+
+### Team & Roles
 
 Over time, the team members will change and move around, so it is essential that that it is clear how everyone should operate on a 'role' basis.
 
 In order to achieve coherence in the architecture and also in project management, we will need to have some roles, such as the following:
 
+* project manager - manage effort to achieve goals on roadmap
 * chief architect - ensure architecture remains coherent, and that proposed changes make sense.
 * merge/build manager - ensure that the downstream builds remain coherent, and correct. Heavily aided by continuous build/test environment.
 * test engineer - primary author and maintainer of the test environment.
 
-### Team Communication
+## Project Management
 
-Since the team is spread across multiple countries, we will need to rely heavily on electronic communications, as follows:
+### Organisational Basis
 
-* an asynch chat tool - currently this is Gitter
-* reliable issue tracking for bugs, fine-grained fixes etc - currently Github issues
-* project management view, for planning work - e.g. Jira
-* teleconf facility for team meetings
-** some teams love weekly standups. Having experienced them, I am not a great fan of forced meetings at more than 2-week or month intervals. One suggestion would be routine monthly dev meeting, with ad hoc telecons to discuss issues as needed.
+EtherCIS Mk II will exist as a new work effort, that produces a product. In project management terms it has to be seen as something separate from any project within the participating companies / orgs. For that reason, although EtherCIS PM has historically been intertwined with Ripple's project in the UK, this will no longer be the case.
 
-### Project Management
+The responsibilities of the project management function on EtherCIS Mk II will be:
+
+* managing the product roadmap, via liaison with participating org representatives
+* ensuring that what the roadmap contains has adequate resources (e.g. by identifying gaps and asking the group for more resources)
+
+### Roadmap / product definition
 
 As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual plan of release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
 
@@ -72,6 +87,16 @@ An initial proposal to achieve this is:
 * do the project planning, release management, time tracking on Jira or a similar tool, in agile mode.
 * provide a Jira help-desk project to capture customer problem reports, issues, etc. These issues will generally lead to new CRs in the main Jira project.
 * do the fine-grained management of bug resolution, implementation decisions with the Github repo issue trackers.
+
+### Team Communication
+
+Since the team is spread across multiple countries, we will need to rely heavily on electronic communications, as follows:
+
+* an asynch chat tool - currently this is Gitter, slack also popular
+* reliable issue tracking for bugs, fine-grained fixes etc - currently Github issues
+* project management view, for planning work - e.g. Jira, Waffle
+* teleconf facility for team meetings
+** some teams love weekly standups. Having experienced them, I am not a great fan of forced meetings at more than 2-week or month intervals, given that a lot of comms happens on slack, email and similar tools. One suggestion would be routine monthly dev meeting, with ad hoc telecons to discuss issues as needed.
 
 ## Technology Choices
 
