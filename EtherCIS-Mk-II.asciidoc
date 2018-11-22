@@ -169,19 +169,21 @@ See https://www.openehr.org/releases/SM/latest/openehr_platform.html[openEHR Pla
 
 ### openEHR Demographics
 
-### Semantic - ADL2/AOM2/OPT2
+### ADL2/AOM2/OPT2
 
 We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
 
-### Software Architecture
+### Querying; AQL evolution
 
 ### Deployment Architecture
 
-## Application Building on EhterCIS Mk II
+## Application Building on EtherCIS Mk II
 
 ### Current technologies
 
 ### Proposed directions
 
 ### Challenges & making things easier
+
+## EtherCIS Mk II for population health, reporting, and analytics
 
