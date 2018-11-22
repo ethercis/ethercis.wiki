@@ -32,14 +32,17 @@ This project will largely be executed by a number of remote groups, initially lo
 
 ### Team & Roles
 
-We will have developers from:
+We will have representatives from:
 
-* Adoc - Christian Chevalley
-* Ripple (UK) - xx
-* HighMed (Germany) - xx
-* VitaGroup (Germany) - xx
-* Core Consulting (Brazil) - xx
-* https://github.com/robdyke[Rob Dyke]
+* Ripple (UK) - Tony Shannon, Phil Barrett, Christian Chevalley
+* HighMed (Germany) - Birger Haarbrandt
+* VitaGroup (Germany) - Stefan Shraps, Stefan Spiska, Ralf Schneider 
+* Core Consulting (Brazil) - Ricardo Goncalves
+* Endeavour (UK) - David Stables
+* Individual experts:
+** Seref Arikan (UK)
+** Rob Tweed (UK)
+** https://github.com/robdyke[Rob Dyke] (UK)
 * others
 
 Over time, the team members will change and move around, so it is essential that that it is clear how everyone should operate on a 'role' basis.
