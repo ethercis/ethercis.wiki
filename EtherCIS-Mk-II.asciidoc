@@ -51,6 +51,7 @@ Individuals currently available / interested:
 * Endeavour (UK) - (David Stables), devs
 * Seref Arikan (UK)
 * Rob Tweed (UK)
+* Marcus Baw (UK)
 * https://github.com/robdyke[Rob Dyke] (UK)
 * others?
 
@@ -75,17 +76,23 @@ The responsibilities of the project management function on EtherCIS Mk II will b
 
 * managing the product roadmap, via liaison with participating org representatives
 * ensuring that what the roadmap contains has adequate resources (e.g. by identifying gaps and asking the group for more resources)
-* ensure that 
+* manage work estimation (e.g. obtain task estimates from workers etc)
+* manage and monitor progress over time
+* overall, ensuring delivery of agreed deliverables in agreed timeframes, and report when divergence becomes apparent.
+
+The team members will have the responsibility of recording time worked on every task, enabling the project status, time-to-go on deliverables etc to be known reasonably accurately at any time.
+
+It is expected initially that the project manager role will be close to full time, and will be dedicated to EtherCIS Mk II project, not any other participating organisation project. For that reason, if the individual is provided by a participating organisation, he/she will be regarded as being on close to full-time loan to the project.
 
 ### Roadmap / product definition
 
-As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual plan of release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
+As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
 
 An initial proposal to achieve this is:
 
-* do the project planning, release management, time tracking on Jira or a similar tool, in agile mode.
-* provide a Jira help-desk project to capture customer problem reports, issues, etc. These issues will generally lead to new CRs in the main Jira project.
-* do the fine-grained management of bug resolution, implementation decisions with the Github repo issue trackers.
+* do the project planning, release management, time tracking on Jira or a similar tool, in mixed trad + agile mode.
+* provide a Jira help-desk project to capture customer problem reports, issues, etc. These issues will generally lead to new CRs in the main project.
+* POSSIBLY - do the fine-grained management of bug resolution, implementation decisions with the Github repo issue trackers. (But time tracking gets hard).
 
 ### Team Communication
 
@@ -103,6 +110,8 @@ This project will largely be executed by a number of remote groups, initially lo
 
 ## Technology Choices
 
+A number of basic technology choices were made in the current version of EhterCIS. These will need to be reviewed by the EtherCIS II group, so that the project has an agreed set of choices.
+
 ### Authentication Approach
 
 The authentication should use the OpenID Connect/ OAuth 2.0 standard instead of a custom implementation as it is right now.  Furthermore, the current service layer implementation should be replaced by one who uses the Spring Boot application framework, this would not only make using OAuth 2.0 trivial, since there is already an implementation for Spring Boot, but also reduce the code complexity [vitagroup].
@@ -115,12 +124,24 @@ Spring - dependency injection
 
 It should be a priority to make the REST Endpoints compatible with the OpenEHR REST EHR API as soon as it is final.[vitagroup].
 
-
 ## Documentation
+
+The project needs to provide the following kinds of lightweight documentation:
+
+* deployment architecture and guide
+* build / CI environment
+* high-level software architecture
+* functional description
+
+Much of this will reside on tool-related sites e.g. CI build pages etc, some will be achieved by referencing other documentation, e.g. openEHR specifications; some will need to be written new.
 
 ## Build Management
 
 For continuous integration CircleCI has a free Plan for open source Projects, as has sonarcloud for code analysis.  In generality, part of the build process should be automatic and comprehensive Unit and Integration tests.  We should priories code quality and error freedom before features. [vitagroup].
+
+Maven central...
+
+Docker
 
 ## Test Environment
 
@@ -136,6 +157,11 @@ Either of these workflows can be used to separate developer changes from the bui
 
 ### Services
 
+* Currently = ?
+* Primarily implementing openEHR REST APIs initially.
+* Other protocols needed e.g. protobuf, Thrift etc?
+
+See https://www.openehr.org/releases/SM/latest/openehr_platform.html[openEHR Platform Services] and https://openehr.atlassian.net/wiki/spaces/spec/pages/357957633/Services+Landscape+for+e-Health[proposed Services Landscape].
 
 ### openEHR Demographics
 
