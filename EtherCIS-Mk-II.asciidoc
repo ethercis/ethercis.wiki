@@ -118,3 +118,7 @@ We propose to make EtherCIS the first openEHR implementation to migrate to ADL2,
 ### Software Architecture
 
 ### Deployment Architecture
+
+
+## 
+end note TS
