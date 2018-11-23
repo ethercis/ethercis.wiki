@@ -128,6 +128,10 @@ Spring - dependency injection
 
 It should be a priority to make the REST Endpoints compatible with the OpenEHR REST EHR API as soon as it is final.[vitagroup].
 
+### Application Development technologies
+
+Currently http://docs.qewdjs.com/[QEWD.js] and https://www.pulsetile.com/[PulseTile] in use to build apps in the UK. Generally speaking, each organisation is most likely to use its current technology. However, there are clearly commonalities in all modern web-app development that are likely to create requirements for tooling or other aspects of EtherCIS MkII.
+
 ### openEHR Flat JSON v Canonical APIs
 
 xxx
