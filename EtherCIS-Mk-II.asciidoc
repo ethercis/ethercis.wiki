@@ -120,13 +120,23 @@ A number of basic technology choices were made in the current version of EhterCI
 
 The authentication should use the OpenID Connect/ OAuth 2.0 standard instead of a custom implementation as it is right now.  Furthermore, the current service layer implementation should be replaced by one who uses the Spring Boot application framework, this would not only make using OAuth 2.0 trivial, since there is already an implementation for Spring Boot, but also reduce the code complexity [vitagroup].
 
-### Java 'standard' Frameworks
+It appears that authorisation (of user / role against called function) is being done too late.
+
+### Component Architecture
+
+The current component architecture is servlet-based and uses a hand-built approach to converting REST URIs to function dispatches. This could arguably be replaced by an off-the-shelf Spring framework pattern that would remove quite a bit of existing code.
 
 Spring - dependency injection
+
+### Run-level / shutdown processing
+
+
 
 ### REST stack
 
 It should be a priority to make the REST Endpoints compatible with the OpenEHR REST EHR API as soon as it is final.[vitagroup].
+
+### DB dependency - Postgres
 
 ### Application Development technologies
 
