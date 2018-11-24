@@ -131,7 +131,7 @@ Spring - dependency injection
 
 ### Run-level / shutdown processing
 
-
+TBD
 
 ### REST stack
 
@@ -139,13 +139,15 @@ It should be a priority to make the REST Endpoints compatible with the OpenEHR R
 
 ### DB dependency - Postgres
 
+TBD
+
 ### Application Development technologies
 
 Currently http://docs.qewdjs.com/[QEWD.js] and https://www.pulsetile.com/[PulseTile] in use to build apps in the UK. Generally speaking, each organisation is most likely to use its current technology. However, there are clearly commonalities in all modern web-app development that are likely to create requirements for tooling or other aspects of EtherCIS MkII.
 
 ### openEHR Flat JSON v Canonical APIs
 
-xxx
+TBD
 
 ## Documentation
 
@@ -168,7 +170,7 @@ Docker
 
 ## Test Environment
 
-xxx
+TBD
 
 ## GitHub Repo Management
 
@@ -188,21 +190,28 @@ See https://www.openehr.org/releases/SM/latest/openehr_platform.html[openEHR Pla
 
 ### openEHR Demographics
 
+TBD
+
 ### ADL2/AOM2/OPT2
 
 We propose to make EtherCIS the first openEHR implementation to migrate to ADL2, and to enable openEHR to determine the steps more clearly for other implementers to do the same.
 
 ### Querying; AQL evolution
 
-### Deployment Architecture
+TBD
 
-## Application Building on EtherCIS Mk II
+### Access Control Extensions
 
-### Current technologies
+TBD
 
-### Proposed directions
+### Legacy Data Approach
+
+TBD
 
 ### Challenges & making things easier
 
+TBD
+
 ## EtherCIS Mk II for population health, reporting, and analytics
 
+TBD
