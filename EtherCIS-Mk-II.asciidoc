@@ -55,6 +55,7 @@ Individuals currently available / interested:
 * Endeavour (UK) - (David Stables), devs
 * Seref Arikan (UK)
 * Rob Tweed (UK)
+* Ian McNicoll (UK)
 * Marcus Baw (UK)
 * https://github.com/robdyke[Rob Dyke] (UK)
 * others?
