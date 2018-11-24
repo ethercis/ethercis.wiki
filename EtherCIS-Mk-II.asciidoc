@@ -47,18 +47,18 @@ TBD
 
 Individuals currently available / interested:
 
-* Christian Chevalley (original EtherCIS lead);
-* Ripple (UK) - Tony Shannon, Phil Barrett
+* Ripple (UK) - Tony Shannon, Phil Barrett, Christian Chevalley (original EtherCIS lead);
 * HighMed (Germany) - Birger Haarbrandt, Jake Smolka
 * VitaGroup (Germany) - Stefan Shraps, Stefan Spiska, Ralf Schneider 
 * Core Consulting (Brazil) - Ricardo Goncalves
 * Endeavour (UK) - (David Stables), devs
-* Seref Arikan (UK)
-* Rob Tweed (UK)
-* Ian McNicoll (UK)
-* Marcus Baw (UK)
-* https://github.com/robdyke[Rob Dyke] (UK)
-* others?
+* Individuals
+** Seref Arikan (UK)
+** Rob Tweed (UK)
+** Ian McNicoll (UK)
+** Marcus Baw (UK)
+** https://github.com/robdyke[Rob Dyke] (UK)
+** others?
 
 ### Team & Roles
 
