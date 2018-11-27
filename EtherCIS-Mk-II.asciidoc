@@ -216,6 +216,10 @@ TBD
 
 TBD
 
+### Data Extraction / ETL
+
+Need 'smart' ETL that dumps out openEHR EHR Extracts (say in JSON), preserving openEHR hierarchical structure. Standard source -> DB tables is too inflexible.
+
 ### Challenges & making things easier
 
 TBD
