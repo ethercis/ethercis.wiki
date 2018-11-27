@@ -89,6 +89,8 @@ The team members will have the responsibility of recording time worked on every 
 
 It is expected initially that the project manager role will be close to full time, and will be dedicated to EtherCIS Mk II project, not any other participating organisation project. For that reason, if the individual is provided by a participating organisation, he/she will be regarded as being on close to full-time loan to the project.
 
+In a similar way, the role of 'architect' will be designated by the stakeholders, by nominating a person or persons to function as an architecture group (max 3 people).
+
 ### Roadmap / product definition
 
 As the team grows, and the number of build product users / customers grows as well, it will be essential to have a defined roadmap at all times, with estimates (regularly updated), and worker time tracking, in order to determine progress. We will also need the usual release milestones, and the ability to put any change request (CR) onto any release. We also need to maintain an issue tracker for customers.
