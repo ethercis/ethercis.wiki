@@ -89,7 +89,7 @@ The team members will have the responsibility of recording time worked on every 
 
 It is expected initially that the project manager role will be close to full time, and will be dedicated to EtherCIS Mk II project, not any other participating organisation project. For that reason, if the individual is provided by a participating organisation, he/she will be regarded as being on close to full-time loan to the project.
 
-In a similar way, the role of 'architect' will be designated by the stakeholders, by nominating a person or persons to function as an architecture group (max 3 people).
+In a similar way, the role of 'architect' will be designated by the stakeholders, by nominating a person or persons to function as an architecture group (max 3 people), to ensure the coherence of the product, and the alignment with stakeholder requirements.
 
 ### Roadmap / product definition
 
