@@ -170,6 +170,12 @@ Maven central...
 
 Docker
 
+### Installation
+
+https://github.com/ethercis/ethercis[Complex install process] - requires Postgres 10 to be running to enable code gen from tables. Best approach - Docker.
+
+See also - https://github.com/serefarikan/ethercis/tree/develop_experimental[Install instructions on Seref's fork].
+
 ## Test Environment
 
 TBD
