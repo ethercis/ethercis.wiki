@@ -214,4 +214,14 @@ TBD
 
 ## EtherCIS Mk II for population health, reporting, and analytics
 
-TBD
+Needs for population health [David Stables@Endeavour]
+
+* A query language that makes multi-stage stream-of-filters style query construction easier (primarily the cohort generation phase)
+* Extensions to ?demographic IM for Facility, Resource, Service, Department, etc
+* An information model (content modelling approach) for driving the selection of attributes to populate the query definition- this is the populated archetype question.
+* Efficient AQL implementation of multi-stage cohort filtering
+* Persistence and management of pop health query patterns / fragments
+* ETL tools
+* De-identification service
+* Better integration with terminologies including Snomed-CT, ICD10, OPCS4, Read 2, Read 3, DM&D, Ucum
+* Legacy data import management features and tools - fine-graining data transform tools like in LinkEHR?
