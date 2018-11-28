@@ -234,7 +234,7 @@ TBD
 
 ## EtherCIS Mk II for population health, reporting, and analytics
 
-Needs for population health [David Stables@Endeavour]
+Needs for population health [David Stables@Endeavour] - see https://discoverydataservice.org/Content/Technical.htm[Discovery data service architecture].
 
 * A query language that makes multi-stage stream-of-filters style query construction easier (primarily the cohort generation phase)
 * Extensions to ?demographic IM for Facility, Resource, Service, Department, etc
