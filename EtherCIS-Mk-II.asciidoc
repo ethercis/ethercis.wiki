@@ -123,6 +123,10 @@ If the project uses and relies on specific tools, ideally they would be open sou
 
 It should also clearly be possible for an overall 'product' to be built from EtherCIS MkII by the addition of closed source components, e.g. for a commercial offering.
 
+The copyright and 'home' of the EtherCIS MkII IP would potentially be most natural with openEHR.org. This requires discussion.
+
+Naming may also be something to consider: 'EtherCIS MkII' is purely a working name.
+
 ## Technology Choices
 
 A number of basic technology choices were made in the current version of EhterCIS. These will need to be reviewed by the EtherCIS II group, so that the project has an agreed set of choices.
