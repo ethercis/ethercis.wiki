@@ -117,13 +117,13 @@ This project will largely be executed by a number of remote groups, initially lo
 
 ## IP Status of EtherCIS MkII
 
-It is assumed that The core services and code of the EtherCIS MkII platform are open source, under the Apache 2 licence or similar. If the project writes new tools, these will also be open source.
+It is assumed that The core services and code of the EtherCIS MkII platform are open source, under the Apache 2 licence or similar. If the project writes new tools, these will also be open sourced under Apache 2.
 
 If the project uses and relies on specific tools, ideally they would be open source, but this is not a requirement, as long as the tool artefacts are in an openly specified format. An example is the Marand ADL-designer that will very soon replace the Ocean Archetype Editor and Template Designer; this is not open source, but it 100% ADL and AOM compliant, and the resulting artefacts can be demonstrably processed by other tools. The UPV LinkEHR tool is a similar case.
 
 It should also clearly be possible for an overall 'product' to be built from EtherCIS MkII by the addition of closed source components, e.g. for a commercial offering.
 
-The copyright and 'home' of the EtherCIS MkII IP would potentially be most natural with openEHR.org. This requires discussion.
+The copyright and 'home' of the EtherCIS MkII IP would potentially be most natural with openEHR.org. This requires discussion, inc with the Ripple Foundation (the current EtherCIS IP holders).
 
 Naming may also be something to consider: 'EtherCIS MkII' is purely a working name.
 
