@@ -119,7 +119,9 @@ This project will largely be executed by a number of remote groups, initially lo
 
 It is assumed that The core services and code of the EtherCIS MkII platform are open source, under the Apache 2 licence or similar. If the project writes new tools, these will also be open sourced under Apache 2.
 
-If the project uses and relies on specific tools, ideally they would be open source, but this is not a requirement, as long as the tool artefacts are in an openly specified format. An example is the Marand ADL-designer that will very soon replace the Ocean Archetype Editor and Template Designer; this is not open source, but it 100% ADL and AOM compliant, and the resulting artefacts can be demonstrably processed by other tools. The UPV LinkEHR tool is a similar case.
+If the EtherCIS MkII project uses and relies on specific tools, they should be open source. 
+It is understood that for openEHR design time purposes, other closed source tools are currently in use, the tool artefacts being in an openly specified format. An example is the Marand ADL-designer that will very soon replace the Ocean Archetype Editor and Template Designer; while this is not open source, it 100% ADL and AOM compliant, and the resulting artefacts can be demonstrably processed by other tools. The UPV LinkEHR tool is a similar case.  Whether these design time tools or tools like them should be open sourced is a separate issue, not within the scope of this EtherCIS MkII project.
+For the openEHR run time purposes that EtherCIS MkII is aimed, the source code and related libraries should all be open sourced under Apache 2 on public git repos.
 
 It should also clearly be possible for an overall 'product' to be built from EtherCIS MkII by the addition of closed source components, e.g. for a commercial offering.
 
