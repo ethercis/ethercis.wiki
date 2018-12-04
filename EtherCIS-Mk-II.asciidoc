@@ -235,6 +235,8 @@ TBD
 
 Need 'smart' ETL that dumps out openEHR EHR Extracts (say in JSON), preserving openEHR hierarchical structure. Standard source -> DB tables is too inflexible.
 
+For research use-cases with complex databases, it might be useful to have a tool that works with relational database schemas (automatically created from templates) that can be used to use classic ETL tools. [HiGHmed]
+
 ### Challenges & making things easier
 
 TBD
