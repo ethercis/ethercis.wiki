@@ -239,6 +239,10 @@ Need 'smart' ETL that dumps out openEHR EHR Extracts (say in JSON), preserving o
 
 TBD
 
+### Platform Utilities
+
+We need some tools based on the openEHR API that can be freely used by commercial and non-commercial implementations. We should think about middleware to help integrate openEHR with IHE XDS, FHIR etc. [HiGHmed]
+
 ## EtherCIS Mk II for population health, reporting, and analytics
 
 Needs for population health [David Stables@Endeavour] - see https://discoverydataservice.org/Content/Technical.htm[Discovery data service architecture].
