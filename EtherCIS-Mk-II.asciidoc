@@ -48,7 +48,7 @@ TBD
 Individuals currently available / interested:
 
 * Ripple (UK) - Tony Shannon, Phil Barrett, Christian Chevalley (original EtherCIS lead);
-* HighMed (Germany) - Birger Haarbrandt, Jake Smolka
+* HighMed (Germany) - Birger Haarbrandt, Jake Smolka, Pablo Pazos, Luis Marco-Ruiz
 * VitaGroup (Germany) - Stefan Shraps, Stefan Spiska, Ralf Schneider 
 * Core Consulting (Brazil) - Ricardo Goncalves
 * Endeavour (UK) - (David Stables), devs
